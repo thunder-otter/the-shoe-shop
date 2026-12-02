@@ -1,0 +1,5 @@
+# Agent-written study guides, kept on one machine
+tracks/
+
+# Settings that belong to one machine
+.claude/settings.local.json

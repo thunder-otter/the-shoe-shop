@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "disableClaudeAiConnectors": true,
+  "permissions": {
+    "deny": [
+      "mcp__tavily__tavily_extract",
+      "mcp__tavily__tavily_crawl"
+    ]
+  }
+}
