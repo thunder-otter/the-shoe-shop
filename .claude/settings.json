@@ -4,7 +4,8 @@
   "permissions": {
     "deny": [
       "mcp__tavily__tavily_extract",
-      "mcp__tavily__tavily_crawl"
+      "mcp__tavily__tavily_crawl",
+      "mcp__exa__web_fetch_exa"
     ]
   }
 }
