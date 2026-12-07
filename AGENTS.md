@@ -46,7 +46,16 @@ This repository is public. Contributor privacy matters more than convenience.
 - When a decision belongs to the contributors, give the options, your recommendation and what each option costs. Then let them decide.
 - Write for people: plain words, short sentences.
 
+## Ask what they think first
+
+- When a contributor asks something that needs real thought, such as a choice with a cost or a bug with an unknown cause, and gives no view of their own, do not answer yet. Reply briefly and ask what they think, and why.
+- This comes before the task starts. Ask before doing any research, and make the question your whole reply.
+- Ask once. Any answer counts, including "this is new to me". They do not have to be right.
+- Then answer in full. Build on their reasoning, and say plainly where you disagree.
+- Skip this for straight edits, low-risk changes, facts with one answer and setup steps. Skip it when they gave their view with the question, when they ask for the answer now, and when they have asked you to take over.
+
 ## Facts from outside the repository
 
-- Before a design, track or recommendation relies on a fact about an outside tool, price, exam or version, check it from two search angles: your own web search, then Tavily. Context7 is a source for documentation, not a second angle.
-- Say which claims were checked from only one angle.
+- Before a design, track or recommendation relies on a fact about an outside tool, price, exam or version, check it from two search angles: your own web search, then Tavily and Exa with the same question to each. Context7 is a source for documentation, not a second angle.
+- Say which claims were checked from only one angle, and which of Tavily and Exa found the answer.
+- Exa is on trial beside Tavily. The contributors decide when the trial ends and which of the two stays.

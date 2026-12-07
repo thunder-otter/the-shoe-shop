@@ -1,29 +1,29 @@
 # The Shoe Shop
 
-A learning project by two contributors. We build a small web product from the bottom up, so that we learn the tools by using them ourselves.
+A learning project by two contributors. We learn new tools by building small things with them ourselves.
 
 Where this document says **recommendations welcome**, it is asking for a second opinion: add, drop or change.
 
 ## Goals
 
-1. **Learn tools we have not used before, or have barely used.**
-2. **Write the code ourselves.** Agents help us; they do not build it for us.
-3. **Design and build little by little.**
+We want to build up our engineering skill and knowledge. We do that by learning tools and stacks that are new to us, and by writing the code by hand. Agents help us; they do not build it for us.
 
-## 1. What we want to learn
+We design and build little by little, with no end product in mind. Each piece of work is small, and it is there to teach us something.
 
-- GitHub and GitHub Actions
-- AWS, starting on the free tier, and how to keep its cost under control
-- Cloudflare
-- Terraform
-- A frontend stack. React, Svelte, Vite and Next are candidates. **Recommendations welcome.**
-- Working with two coding agents, Codex and Claude Code, from one shared set of rules
-- Building and customising the setup those agents work in
-- Designing non-prod systems from the ground up, learning about each component as we go
-- Whatever else a piece of work turns out to need, for example a test runner such as Vitest
-- Clean habits, such as git hooks that stop a secret from being committed
+## What we want to learn
 
-## 2. Writing the code ourselves
+This list is loose on purpose, so that it can give us ideas later. The names are examples, not a plan. **Recommendations welcome.**
+
+- **Frontend:** frameworks such as Astro, React, Svelte and Vue.
+- **Backend and cloud:** platforms such as Cloudflare, AWS, DigitalOcean and Google Cloud, and how to keep their cost under control.
+- **Infrastructure and delivery:** tools such as GitHub Actions, Terraform and Docker.
+- **Languages that are new to us,** such as Go.
+- **Working with coding agents:** Codex and Claude Code, from one shared set of rules, and building the setup they work in.
+- **System design:** designing non-prod systems from the ground up, learning about each component as we go.
+- **Clean habits:** such as tests, and git hooks that stop a secret from being committed.
+- Whatever else a piece of work turns out to need.
+
+## Writing the code ourselves
 
 The best way to learn is to write the code. But finding the right documentation, and working out where to begin, can eat all the time.
 
@@ -37,9 +37,9 @@ We are the implementors. Agents write the tracks, review our work and help us fi
 
 Either of us can finish any piece of work alone.
 
-## 3. Little by little
+## Little by little
 
-- There is no big picture of the app. We build from the bottom up.
+- There is no big picture and no end product. We build from the bottom up.
 - We think only about what the current piece of work needs.
 - Something enters the repository only when one of us has decided it. That is our guard against scope creep.
 
